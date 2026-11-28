@@ -2064,8 +2064,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3949; Cancelled: extended; Status: active; First seen: 2026-11-16T15:26:30+00:00; Last seen: 2026-11-27T16:26:58+00:00",
-        "updated": "2026-11-27T16:26:58+00:00"
+        "geometry_notes": "NEFSC ID: 3949; Cancelled: extended; Status: active; First seen: 2026-11-16T15:26:30+00:00; Last seen: 2026-11-28T15:19:55+00:00",
+        "updated": "2026-11-28T15:19:55+00:00"
       }
     },
     {
@@ -2117,8 +2117,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3950; Cancelled: None; Status: active; First seen: 2026-11-16T15:26:30+00:00; Last seen: 2026-11-27T16:26:58+00:00",
-        "updated": "2026-11-27T16:26:58+00:00"
+        "geometry_notes": "NEFSC ID: 3950; Cancelled: extended; Status: active; First seen: 2026-11-16T15:26:30+00:00; Last seen: 2026-11-28T15:19:55+00:00",
+        "updated": "2026-11-28T15:19:55+00:00"
       }
     },
     {
@@ -2170,8 +2170,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3951; Cancelled: None; Status: active; First seen: 2026-11-20T15:12:18+00:00; Last seen: 2026-11-27T16:26:58+00:00",
-        "updated": "2026-11-27T16:26:58+00:00"
+        "geometry_notes": "NEFSC ID: 3951; Cancelled: None; Status: active; First seen: 2026-11-20T15:12:18+00:00; Last seen: 2026-11-28T15:19:55+00:00",
+        "updated": "2026-11-28T15:19:55+00:00"
       }
     },
     {
@@ -2223,8 +2223,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3952; Cancelled: None; Status: active; First seen: 2026-11-26T16:41:34+00:00; Last seen: 2026-11-27T16:26:58+00:00",
-        "updated": "2026-11-27T16:26:58+00:00"
+        "geometry_notes": "NEFSC ID: 3952; Cancelled: None; Status: active; First seen: 2026-11-26T16:41:34+00:00; Last seen: 2026-11-28T15:19:55+00:00",
+        "updated": "2026-11-28T15:19:55+00:00"
       }
     },
     {
@@ -2276,8 +2276,114 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3953; Cancelled: None; Status: active; First seen: 2026-11-26T16:41:34+00:00; Last seen: 2026-11-27T16:26:58+00:00",
-        "updated": "2026-11-27T16:26:58+00:00"
+        "geometry_notes": "NEFSC ID: 3953; Cancelled: None; Status: active; First seen: 2026-11-26T16:41:34+00:00; Last seen: 2026-11-28T15:19:55+00:00",
+        "updated": "2026-11-28T15:19:55+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.5699999995716,
+              37.4200000003369
+            ],
+            [
+              -74.9399999995695,
+              37.4200000003369
+            ],
+            [
+              -74.9399999995695,
+              36.9099999997508
+            ],
+            [
+              -75.5699999995716,
+              36.9099999997508
+            ],
+            [
+              -75.5699999995716,
+              37.4200000003369
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fid": "NEFSC-3954",
+        "name": "39nm NE Virginia Beach VA",
+        "measure_type": "NEFSC Right Whale Slow Zone",
+        "mandatory": false,
+        "description": null,
+        "country": null,
+        "seasonality": null,
+        "start": "2026-11-28",
+        "end": "2026-12-12",
+        "speed_limit_kn": 10.0,
+        "dynamic": true,
+        "activation_trigger": "a",
+        "distance_min_m": null,
+        "vessel_len_min_m": null,
+        "taxons": "",
+        "source_url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/NEFSC_Dynamic_Management_Areas/FeatureServer/0",
+        "s127_feature": "RestrictedAreaRegulatory",
+        "s127_feature_subcat": "speed restricted",
+        "provided_coordinates": "",
+        "geometry_notes": "NEFSC ID: 3954; Cancelled: None; Status: active; First seen: 2026-11-28T15:19:55+00:00; Last seen: 2026-11-28T15:19:55+00:00",
+        "updated": "2026-11-28T15:19:55+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.9500000003361,
+              40.3499999997957
+            ],
+            [
+              -73.2899999996495,
+              40.3499999997957
+            ],
+            [
+              -73.2899999996495,
+              39.8399999998099
+            ],
+            [
+              -73.9500000003361,
+              39.8399999998099
+            ],
+            [
+              -73.9500000003361,
+              40.3499999997957
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fid": "NEFSC-3955",
+        "name": "44nm S New York NY",
+        "measure_type": "NEFSC Right Whale Slow Zone",
+        "mandatory": false,
+        "description": null,
+        "country": null,
+        "seasonality": null,
+        "start": "2026-11-28",
+        "end": "2026-12-13",
+        "speed_limit_kn": 10.0,
+        "dynamic": true,
+        "activation_trigger": "a",
+        "distance_min_m": null,
+        "vessel_len_min_m": null,
+        "taxons": "",
+        "source_url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/NEFSC_Dynamic_Management_Areas/FeatureServer/0",
+        "s127_feature": "RestrictedAreaRegulatory",
+        "s127_feature_subcat": "speed restricted",
+        "provided_coordinates": "",
+        "geometry_notes": "NEFSC ID: 3955; Cancelled: None; Status: active; First seen: 2026-11-28T15:19:55+00:00; Last seen: 2026-11-28T15:19:55+00:00",
+        "updated": "2026-11-28T15:19:55+00:00"
       }
     }
   ]
