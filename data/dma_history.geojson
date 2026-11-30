@@ -2064,7 +2064,7 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3949; Cancelled: extended; Status: active; First seen: 2026-11-16T15:26:30+00:00; Last seen: 2026-11-29T15:22:06+00:00",
+        "geometry_notes": "NEFSC ID: 3949; Cancelled: extended; Status: expired_or_cancelled; First seen: 2026-11-16T15:26:30+00:00; Last seen: 2026-11-29T15:22:06+00:00; Gone since: 2026-11-30T18:52:49+00:00",
         "updated": "2026-11-29T15:22:06+00:00"
       }
     },
@@ -2117,7 +2117,7 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3950; Cancelled: extended; Status: active; First seen: 2026-11-16T15:26:30+00:00; Last seen: 2026-11-29T15:22:06+00:00",
+        "geometry_notes": "NEFSC ID: 3950; Cancelled: extended; Status: expired_or_cancelled; First seen: 2026-11-16T15:26:30+00:00; Last seen: 2026-11-29T15:22:06+00:00; Gone since: 2026-11-30T18:52:49+00:00",
         "updated": "2026-11-29T15:22:06+00:00"
       }
     },
@@ -2170,8 +2170,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3951; Cancelled: None; Status: active; First seen: 2026-11-20T15:12:18+00:00; Last seen: 2026-11-29T15:22:06+00:00",
-        "updated": "2026-11-29T15:22:06+00:00"
+        "geometry_notes": "NEFSC ID: 3951; Cancelled: None; Status: active; First seen: 2026-11-20T15:12:18+00:00; Last seen: 2026-11-30T18:52:49+00:00",
+        "updated": "2026-11-30T18:52:49+00:00"
       }
     },
     {
@@ -2223,8 +2223,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3952; Cancelled: None; Status: active; First seen: 2026-11-26T16:41:34+00:00; Last seen: 2026-11-29T15:22:06+00:00",
-        "updated": "2026-11-29T15:22:06+00:00"
+        "geometry_notes": "NEFSC ID: 3952; Cancelled: None; Status: active; First seen: 2026-11-26T16:41:34+00:00; Last seen: 2026-11-30T18:52:49+00:00",
+        "updated": "2026-11-30T18:52:49+00:00"
       }
     },
     {
@@ -2276,8 +2276,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3953; Cancelled: None; Status: active; First seen: 2026-11-26T16:41:34+00:00; Last seen: 2026-11-29T15:22:06+00:00",
-        "updated": "2026-11-29T15:22:06+00:00"
+        "geometry_notes": "NEFSC ID: 3953; Cancelled: None; Status: active; First seen: 2026-11-26T16:41:34+00:00; Last seen: 2026-11-30T18:52:49+00:00",
+        "updated": "2026-11-30T18:52:49+00:00"
       }
     },
     {
@@ -2329,8 +2329,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3954; Cancelled: None; Status: active; First seen: 2026-11-28T15:19:55+00:00; Last seen: 2026-11-29T15:22:06+00:00",
-        "updated": "2026-11-29T15:22:06+00:00"
+        "geometry_notes": "NEFSC ID: 3954; Cancelled: None; Status: active; First seen: 2026-11-28T15:19:55+00:00; Last seen: 2026-11-30T18:52:49+00:00",
+        "updated": "2026-11-30T18:52:49+00:00"
       }
     },
     {
@@ -2382,8 +2382,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3955; Cancelled: None; Status: active; First seen: 2026-11-28T15:19:55+00:00; Last seen: 2026-11-29T15:22:06+00:00",
-        "updated": "2026-11-29T15:22:06+00:00"
+        "geometry_notes": "NEFSC ID: 3955; Cancelled: None; Status: active; First seen: 2026-11-28T15:19:55+00:00; Last seen: 2026-11-30T18:52:49+00:00",
+        "updated": "2026-11-30T18:52:49+00:00"
       }
     }
   ]
