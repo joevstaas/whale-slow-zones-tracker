@@ -1605,7 +1605,7 @@
       "trigger_type": "a",
       "expiration_date": "10-DEC-2026 00:00:01",
       "first_seen": "2026-11-26T16:41:34+00:00",
-      "last_seen": "2026-12-08T17:58:38+00:00",
+      "last_seen": "2026-12-09T20:25:27+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1644,7 +1644,7 @@
       "trigger_type": "a",
       "expiration_date": "11-DEC-2026 00:00:01",
       "first_seen": "2026-11-26T16:41:34+00:00",
-      "last_seen": "2026-12-08T17:58:38+00:00",
+      "last_seen": "2026-12-09T20:25:27+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1683,7 +1683,7 @@
       "trigger_type": "a",
       "expiration_date": "12-DEC-2026 00:00:01",
       "first_seen": "2026-11-28T15:19:55+00:00",
-      "last_seen": "2026-12-08T17:58:38+00:00",
+      "last_seen": "2026-12-09T20:25:27+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1722,7 +1722,7 @@
       "trigger_type": "a",
       "expiration_date": "13-DEC-2026 00:00:01",
       "first_seen": "2026-11-28T15:19:55+00:00",
-      "last_seen": "2026-12-08T17:58:38+00:00",
+      "last_seen": "2026-12-09T20:25:27+00:00",
       "cancelled": "extended",
       "comments": null,
       "geometry": {
@@ -1761,7 +1761,7 @@
       "trigger_type": "v",
       "expiration_date": "19-DEC-2026 00:00:01",
       "first_seen": "2026-12-04T14:36:11+00:00",
-      "last_seen": "2026-12-08T17:58:38+00:00",
+      "last_seen": "2026-12-09T20:25:27+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1800,7 +1800,7 @@
       "trigger_type": "v",
       "expiration_date": "19-DEC-2026 00:00:01",
       "first_seen": "2026-12-04T14:36:11+00:00",
-      "last_seen": "2026-12-08T17:58:38+00:00",
+      "last_seen": "2026-12-09T20:25:27+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1839,7 +1839,7 @@
       "trigger_type": "v",
       "expiration_date": "20-DEC-2026 00:00:01",
       "first_seen": "2026-12-05T15:26:31+00:00",
-      "last_seen": "2026-12-08T17:58:38+00:00",
+      "last_seen": "2026-12-09T20:25:27+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1878,7 +1878,7 @@
       "trigger_type": "a",
       "expiration_date": "23-DEC-2026 00:00:01",
       "first_seen": "2026-12-08T17:58:38+00:00",
-      "last_seen": "2026-12-08T17:58:38+00:00",
+      "last_seen": "2026-12-09T20:25:27+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -3766,6 +3766,19 @@
     },
     {
       "timestamp": "2026-12-08T17:58:38+00:00",
+      "active_zone_ids": [
+        "3952",
+        "3953",
+        "3954",
+        "3955",
+        "3956",
+        "3957",
+        "3958",
+        "3959"
+      ]
+    },
+    {
+      "timestamp": "2026-12-09T20:25:27+00:00",
       "active_zone_ids": [
         "3952",
         "3953",
