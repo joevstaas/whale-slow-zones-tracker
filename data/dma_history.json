@@ -1761,7 +1761,7 @@
       "trigger_type": "v",
       "expiration_date": "19-DEC-2026 00:00:01",
       "first_seen": "2026-12-04T14:36:11+00:00",
-      "last_seen": "2026-12-16T16:57:28+00:00",
+      "last_seen": "2026-12-17T12:44:23+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1800,7 +1800,7 @@
       "trigger_type": "v",
       "expiration_date": "19-DEC-2026 00:00:01",
       "first_seen": "2026-12-04T14:36:11+00:00",
-      "last_seen": "2026-12-16T16:57:28+00:00",
+      "last_seen": "2026-12-17T12:44:23+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1839,7 +1839,7 @@
       "trigger_type": "v",
       "expiration_date": "20-DEC-2026 00:00:01",
       "first_seen": "2026-12-05T15:26:31+00:00",
-      "last_seen": "2026-12-16T16:57:28+00:00",
+      "last_seen": "2026-12-17T12:44:23+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1878,8 +1878,8 @@
       "trigger_type": "a",
       "expiration_date": "23-DEC-2026 00:00:01",
       "first_seen": "2026-12-08T17:58:38+00:00",
-      "last_seen": "2026-12-16T16:57:28+00:00",
-      "cancelled": null,
+      "last_seen": "2026-12-17T12:44:23+00:00",
+      "cancelled": "extended",
       "comments": null,
       "geometry": {
         "type": "Polygon",
@@ -1917,7 +1917,7 @@
       "trigger_type": "a",
       "expiration_date": "27-DEC-2026 00:00:01",
       "first_seen": "2026-12-11T23:08:39+00:00",
-      "last_seen": "2026-12-16T16:57:28+00:00",
+      "last_seen": "2026-12-17T12:44:23+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1956,7 +1956,7 @@
       "trigger_type": "a",
       "expiration_date": "30-DEC-2026 00:00:01",
       "first_seen": "2026-12-16T02:07:32+00:00",
-      "last_seen": "2026-12-16T16:57:28+00:00",
+      "last_seen": "2026-12-17T12:44:23+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1982,6 +1982,84 @@
             [
               -75.57,
               37.42
+            ]
+          ]
+        ]
+      },
+      "status": "active",
+      "gone_since": null
+    },
+    "3962": {
+      "id": 3962,
+      "name": "44nm S New York NY",
+      "trigger_type": "a",
+      "expiration_date": "01-JAN-2027 00:00:01",
+      "first_seen": "2026-12-17T12:44:23+00:00",
+      "last_seen": "2026-12-17T12:44:23+00:00",
+      "cancelled": null,
+      "comments": null,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.95,
+              40.35
+            ],
+            [
+              -73.29,
+              40.35
+            ],
+            [
+              -73.29,
+              39.84
+            ],
+            [
+              -73.95,
+              39.84
+            ],
+            [
+              -73.95,
+              40.35
+            ]
+          ]
+        ]
+      },
+      "status": "active",
+      "gone_since": null
+    },
+    "3963": {
+      "id": 3963,
+      "name": "21nm E Ocean City MD",
+      "trigger_type": "a",
+      "expiration_date": "01-JAN-2027 00:00:01",
+      "first_seen": "2026-12-17T12:44:23+00:00",
+      "last_seen": "2026-12-17T12:44:23+00:00",
+      "cancelled": null,
+      "comments": null,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.97,
+              38.56
+            ],
+            [
+              -74.32,
+              38.56
+            ],
+            [
+              -74.32,
+              38.05
+            ],
+            [
+              -74.96,
+              38.05
+            ],
+            [
+              -74.97,
+              38.56
             ]
           ]
         ]
@@ -3943,6 +4021,19 @@
         "3959",
         "3960",
         "3961"
+      ]
+    },
+    {
+      "timestamp": "2026-12-17T12:44:23+00:00",
+      "active_zone_ids": [
+        "3956",
+        "3957",
+        "3958",
+        "3959",
+        "3960",
+        "3961",
+        "3962",
+        "3963"
       ]
     }
   ]

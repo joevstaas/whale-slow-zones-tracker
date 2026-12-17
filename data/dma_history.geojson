@@ -2435,8 +2435,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3956; Cancelled: None; Status: active; First seen: 2026-12-04T14:36:11+00:00; Last seen: 2026-12-16T16:57:28+00:00",
-        "updated": "2026-12-16T16:57:28+00:00"
+        "geometry_notes": "NEFSC ID: 3956; Cancelled: None; Status: active; First seen: 2026-12-04T14:36:11+00:00; Last seen: 2026-12-17T12:44:23+00:00",
+        "updated": "2026-12-17T12:44:23+00:00"
       }
     },
     {
@@ -2488,8 +2488,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3957; Cancelled: None; Status: active; First seen: 2026-12-04T14:36:11+00:00; Last seen: 2026-12-16T16:57:28+00:00",
-        "updated": "2026-12-16T16:57:28+00:00"
+        "geometry_notes": "NEFSC ID: 3957; Cancelled: None; Status: active; First seen: 2026-12-04T14:36:11+00:00; Last seen: 2026-12-17T12:44:23+00:00",
+        "updated": "2026-12-17T12:44:23+00:00"
       }
     },
     {
@@ -2541,8 +2541,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3958; Cancelled: None; Status: active; First seen: 2026-12-05T15:26:31+00:00; Last seen: 2026-12-16T16:57:28+00:00",
-        "updated": "2026-12-16T16:57:28+00:00"
+        "geometry_notes": "NEFSC ID: 3958; Cancelled: None; Status: active; First seen: 2026-12-05T15:26:31+00:00; Last seen: 2026-12-17T12:44:23+00:00",
+        "updated": "2026-12-17T12:44:23+00:00"
       }
     },
     {
@@ -2594,8 +2594,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3959; Cancelled: None; Status: active; First seen: 2026-12-08T17:58:38+00:00; Last seen: 2026-12-16T16:57:28+00:00",
-        "updated": "2026-12-16T16:57:28+00:00"
+        "geometry_notes": "NEFSC ID: 3959; Cancelled: extended; Status: active; First seen: 2026-12-08T17:58:38+00:00; Last seen: 2026-12-17T12:44:23+00:00",
+        "updated": "2026-12-17T12:44:23+00:00"
       }
     },
     {
@@ -2647,8 +2647,8 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3960; Cancelled: None; Status: active; First seen: 2026-12-11T23:08:39+00:00; Last seen: 2026-12-16T16:57:28+00:00",
-        "updated": "2026-12-16T16:57:28+00:00"
+        "geometry_notes": "NEFSC ID: 3960; Cancelled: None; Status: active; First seen: 2026-12-11T23:08:39+00:00; Last seen: 2026-12-17T12:44:23+00:00",
+        "updated": "2026-12-17T12:44:23+00:00"
       }
     },
     {
@@ -2700,8 +2700,114 @@
         "s127_feature": "RestrictedAreaRegulatory",
         "s127_feature_subcat": "speed restricted",
         "provided_coordinates": "",
-        "geometry_notes": "NEFSC ID: 3961; Cancelled: None; Status: active; First seen: 2026-12-16T02:07:32+00:00; Last seen: 2026-12-16T16:57:28+00:00",
-        "updated": "2026-12-16T16:57:28+00:00"
+        "geometry_notes": "NEFSC ID: 3961; Cancelled: None; Status: active; First seen: 2026-12-16T02:07:32+00:00; Last seen: 2026-12-17T12:44:23+00:00",
+        "updated": "2026-12-17T12:44:23+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.95,
+              40.35
+            ],
+            [
+              -73.29,
+              40.35
+            ],
+            [
+              -73.29,
+              39.84
+            ],
+            [
+              -73.95,
+              39.84
+            ],
+            [
+              -73.95,
+              40.35
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fid": "NEFSC-3962",
+        "name": "44nm S New York NY",
+        "measure_type": "NEFSC Right Whale Slow Zone",
+        "mandatory": false,
+        "description": null,
+        "country": null,
+        "seasonality": null,
+        "start": "2026-12-17",
+        "end": "2027-01-01",
+        "speed_limit_kn": 10.0,
+        "dynamic": true,
+        "activation_trigger": "a",
+        "distance_min_m": null,
+        "vessel_len_min_m": null,
+        "taxons": "",
+        "source_url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/NEFSC_Dynamic_Management_Areas/FeatureServer/0",
+        "s127_feature": "RestrictedAreaRegulatory",
+        "s127_feature_subcat": "speed restricted",
+        "provided_coordinates": "",
+        "geometry_notes": "NEFSC ID: 3962; Cancelled: None; Status: active; First seen: 2026-12-17T12:44:23+00:00; Last seen: 2026-12-17T12:44:23+00:00",
+        "updated": "2026-12-17T12:44:23+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.97,
+              38.56
+            ],
+            [
+              -74.32,
+              38.56
+            ],
+            [
+              -74.32,
+              38.05
+            ],
+            [
+              -74.96,
+              38.05
+            ],
+            [
+              -74.97,
+              38.56
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "fid": "NEFSC-3963",
+        "name": "21nm E Ocean City MD",
+        "measure_type": "NEFSC Right Whale Slow Zone",
+        "mandatory": false,
+        "description": null,
+        "country": null,
+        "seasonality": null,
+        "start": "2026-12-17",
+        "end": "2027-01-01",
+        "speed_limit_kn": 10.0,
+        "dynamic": true,
+        "activation_trigger": "a",
+        "distance_min_m": null,
+        "vessel_len_min_m": null,
+        "taxons": "",
+        "source_url": "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/ArcGIS/rest/services/NEFSC_Dynamic_Management_Areas/FeatureServer/0",
+        "s127_feature": "RestrictedAreaRegulatory",
+        "s127_feature_subcat": "speed restricted",
+        "provided_coordinates": "",
+        "geometry_notes": "NEFSC ID: 3963; Cancelled: None; Status: active; First seen: 2026-12-17T12:44:23+00:00; Last seen: 2026-12-17T12:44:23+00:00",
+        "updated": "2026-12-17T12:44:23+00:00"
       }
     }
   ]
