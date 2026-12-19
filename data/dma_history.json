@@ -1791,8 +1791,8 @@
           ]
         ]
       },
-      "status": "active",
-      "gone_since": null
+      "status": "expired_or_cancelled",
+      "gone_since": "2026-12-19T11:46:19+00:00"
     },
     "3957": {
       "id": 3957,
@@ -1830,8 +1830,8 @@
           ]
         ]
       },
-      "status": "active",
-      "gone_since": null
+      "status": "expired_or_cancelled",
+      "gone_since": "2026-12-19T11:46:19+00:00"
     },
     "3958": {
       "id": 3958,
@@ -1839,8 +1839,8 @@
       "trigger_type": "v",
       "expiration_date": "20-DEC-2026 00:00:01",
       "first_seen": "2026-12-05T15:26:31+00:00",
-      "last_seen": "2026-12-18T12:22:05+00:00",
-      "cancelled": null,
+      "last_seen": "2026-12-19T11:46:19+00:00",
+      "cancelled": "extended",
       "comments": null,
       "geometry": {
         "type": "Polygon",
@@ -1878,7 +1878,7 @@
       "trigger_type": "a",
       "expiration_date": "23-DEC-2026 00:00:01",
       "first_seen": "2026-12-08T17:58:38+00:00",
-      "last_seen": "2026-12-18T12:22:05+00:00",
+      "last_seen": "2026-12-19T11:46:19+00:00",
       "cancelled": "extended",
       "comments": null,
       "geometry": {
@@ -1917,7 +1917,7 @@
       "trigger_type": "a",
       "expiration_date": "27-DEC-2026 00:00:01",
       "first_seen": "2026-12-11T23:08:39+00:00",
-      "last_seen": "2026-12-18T12:22:05+00:00",
+      "last_seen": "2026-12-19T11:46:19+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1956,7 +1956,7 @@
       "trigger_type": "a",
       "expiration_date": "30-DEC-2026 00:00:01",
       "first_seen": "2026-12-16T02:07:32+00:00",
-      "last_seen": "2026-12-18T12:22:05+00:00",
+      "last_seen": "2026-12-19T11:46:19+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -1995,7 +1995,7 @@
       "trigger_type": "a",
       "expiration_date": "01-JAN-2027 00:00:01",
       "first_seen": "2026-12-17T12:44:23+00:00",
-      "last_seen": "2026-12-18T12:22:05+00:00",
+      "last_seen": "2026-12-19T11:46:19+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -2034,7 +2034,7 @@
       "trigger_type": "a",
       "expiration_date": "01-JAN-2027 00:00:01",
       "first_seen": "2026-12-17T12:44:23+00:00",
-      "last_seen": "2026-12-18T12:22:05+00:00",
+      "last_seen": "2026-12-19T11:46:19+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -2060,6 +2060,123 @@
             [
               -74.97,
               38.56
+            ]
+          ]
+        ]
+      },
+      "status": "active",
+      "gone_since": null
+    },
+    "3964": {
+      "id": 3964,
+      "name": "35nm S Nantucket MA",
+      "trigger_type": "v",
+      "expiration_date": "03-JAN-2027 00:00:01",
+      "first_seen": "2026-12-19T11:46:19+00:00",
+      "last_seen": "2026-12-19T11:46:19+00:00",
+      "cancelled": null,
+      "comments": null,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70.18,
+              40.99
+            ],
+            [
+              -69.51,
+              40.99
+            ],
+            [
+              -69.51,
+              40.47
+            ],
+            [
+              -70.18,
+              40.47
+            ],
+            [
+              -70.18,
+              40.99
+            ]
+          ]
+        ]
+      },
+      "status": "active",
+      "gone_since": null
+    },
+    "3965": {
+      "id": 3965,
+      "name": "15nm E Nantucket MA",
+      "trigger_type": "v",
+      "expiration_date": "03-JAN-2027 00:00:01",
+      "first_seen": "2026-12-19T11:46:19+00:00",
+      "last_seen": "2026-12-19T11:46:19+00:00",
+      "cancelled": null,
+      "comments": null,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70.11,
+              41.45
+            ],
+            [
+              -69.4,
+              41.45
+            ],
+            [
+              -69.4,
+              40.94
+            ],
+            [
+              -70.11,
+              40.94
+            ],
+            [
+              -70.11,
+              41.45
+            ]
+          ]
+        ]
+      },
+      "status": "active",
+      "gone_since": null
+    },
+    "3966": {
+      "id": 3966,
+      "name": "Cape Cod Bay",
+      "trigger_type": "v",
+      "expiration_date": "03-JAN-2027 00:00:01",
+      "first_seen": "2026-12-19T11:46:19+00:00",
+      "last_seen": "2026-12-19T11:46:19+00:00",
+      "cancelled": null,
+      "comments": null,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70.61,
+              42.11
+            ],
+            [
+              -69.89,
+              42.11
+            ],
+            [
+              -69.89,
+              41.56
+            ],
+            [
+              -70.61,
+              41.56
+            ],
+            [
+              -70.61,
+              42.11
             ]
           ]
         ]
@@ -4047,6 +4164,20 @@
         "3961",
         "3962",
         "3963"
+      ]
+    },
+    {
+      "timestamp": "2026-12-19T11:46:19+00:00",
+      "active_zone_ids": [
+        "3958",
+        "3959",
+        "3960",
+        "3961",
+        "3962",
+        "3963",
+        "3964",
+        "3965",
+        "3966"
       ]
     }
   ]
