@@ -1995,7 +1995,7 @@
       "trigger_type": "a",
       "expiration_date": "01-JAN-2027 00:00:01",
       "first_seen": "2026-12-17T12:44:23+00:00",
-      "last_seen": "2026-12-30T13:57:14+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
       "cancelled": "extended",
       "comments": null,
       "geometry": {
@@ -2034,7 +2034,7 @@
       "trigger_type": "a",
       "expiration_date": "01-JAN-2027 00:00:01",
       "first_seen": "2026-12-17T12:44:23+00:00",
-      "last_seen": "2026-12-30T13:57:14+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
       "cancelled": "extended",
       "comments": null,
       "geometry": {
@@ -2073,7 +2073,7 @@
       "trigger_type": "v",
       "expiration_date": "03-JAN-2027 00:00:01",
       "first_seen": "2026-12-19T11:46:19+00:00",
-      "last_seen": "2026-12-30T13:57:14+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -2112,7 +2112,7 @@
       "trigger_type": "v",
       "expiration_date": "03-JAN-2027 00:00:01",
       "first_seen": "2026-12-19T11:46:19+00:00",
-      "last_seen": "2026-12-30T13:57:14+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -2151,7 +2151,7 @@
       "trigger_type": "v",
       "expiration_date": "03-JAN-2027 00:00:01",
       "first_seen": "2026-12-19T11:46:19+00:00",
-      "last_seen": "2026-12-30T13:57:14+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -2220,8 +2220,8 @@
           ]
         ]
       },
-      "status": "active",
-      "gone_since": null
+      "status": "expired_or_cancelled",
+      "gone_since": "2026-12-31T14:12:02+00:00"
     },
     "3968": {
       "id": 3968,
@@ -2229,7 +2229,7 @@
       "trigger_type": "v",
       "expiration_date": "04-JAN-2027 00:00:01",
       "first_seen": "2026-12-20T11:53:29+00:00",
-      "last_seen": "2026-12-30T13:57:14+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -2268,7 +2268,7 @@
       "trigger_type": "a",
       "expiration_date": "08-JAN-2027 00:00:01",
       "first_seen": "2026-12-24T13:36:15+00:00",
-      "last_seen": "2026-12-30T13:57:14+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -2346,7 +2346,7 @@
       "trigger_type": "a",
       "expiration_date": "09-JAN-2027 00:00:01",
       "first_seen": "2026-12-25T13:26:59+00:00",
-      "last_seen": "2026-12-30T13:57:14+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -2385,7 +2385,7 @@
       "trigger_type": "a",
       "expiration_date": "10-JAN-2027 00:00:01",
       "first_seen": "2026-12-27T12:56:31+00:00",
-      "last_seen": "2026-12-30T13:57:14+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -2424,7 +2424,7 @@
       "trigger_type": "a",
       "expiration_date": "11-JAN-2027 00:00:01",
       "first_seen": "2026-12-27T12:56:31+00:00",
-      "last_seen": "2026-12-30T13:57:14+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -2463,7 +2463,7 @@
       "trigger_type": "v",
       "expiration_date": "12-JAN-2027 00:00:01",
       "first_seen": "2026-12-30T13:57:14+00:00",
-      "last_seen": "2026-12-30T13:57:14+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
       "cancelled": null,
       "comments": null,
       "geometry": {
@@ -2489,6 +2489,45 @@
             [
               -75.65,
               36.45
+            ]
+          ]
+        ]
+      },
+      "status": "active",
+      "gone_since": null
+    },
+    "3975": {
+      "id": 3975,
+      "name": "25nm E Virginia Beach VA",
+      "trigger_type": "a",
+      "expiration_date": "14-JAN-2027 00:00:01",
+      "first_seen": "2026-12-31T14:12:02+00:00",
+      "last_seen": "2026-12-31T14:12:02+00:00",
+      "cancelled": null,
+      "comments": null,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.79,
+              36.97
+            ],
+            [
+              -75.16,
+              36.97
+            ],
+            [
+              -75.16,
+              36.46
+            ],
+            [
+              -75.79,
+              36.46
+            ],
+            [
+              -75.79,
+              36.97
             ]
           ]
         ]
@@ -4672,6 +4711,23 @@
         "3972",
         "3973",
         "3974"
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T14:12:02+00:00",
+      "active_zone_ids": [
+        "3962",
+        "3963",
+        "3964",
+        "3965",
+        "3966",
+        "3968",
+        "3969",
+        "3971",
+        "3972",
+        "3973",
+        "3974",
+        "3975"
       ]
     }
   ]
